@@ -28,16 +28,14 @@ const rule = 'border-night-fg/15';
     </div>
   </div>
   <nav aria-label="Footer" class:list={['grid content-start divide-y bg-night lg:border-l', rule]}>
-    {
-      links.map(({ label, href }) => (
-        <Link
-          href={href}
-          class:list={['eyebrow px-6 py-6 text-night-fg transition-colors hover:text-accent', rule]}
-        >
-          {label}
-        </Link>
-      ))
-    }
+    {links.map(({ label, href }) => (
+      <Link
+        href={href}
+        class:list={['eyebrow px-6 py-6 text-night-fg transition-colors hover:text-accent', rule]}
+      >
+        {label}
+      </Link>
+    ))}
   </nav>
   <dl class:list={['grid content-between gap-8 bg-night p-10 text-night-fg lg:border-l', rule]}>
     <div>
@@ -50,9 +48,8 @@ const rule = 'border-night-fg/15';
     <div>
       <dt class="eyebrow text-night-fg/60">License</dt>
       <dd class="mt-2">
-        AGPL-3.0, or <Link href={LINKS.commercial} class={inline}>commercial</Link>. What you export is yours: <Link href={LINKS.license} class={inline}
-          >the license FAQ</Link
-        >.
+        AGPL-3.0, or <Link href={LINKS.commercial} class={inline}>commercial</Link>. What you export
+        is yours: <Link href={LINKS.license} class={inline}>the license FAQ</Link>.
       </dd>
     </div>
   </dl>

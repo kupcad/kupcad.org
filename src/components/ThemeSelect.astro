@@ -20,8 +20,13 @@ const OPTIONS = [
     <circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
     <path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"></path>
   </svg>
-  <select data-theme-select class="eyebrow cursor-pointer appearance-none bg-transparent outline-offset-4">
-    {OPTIONS.map(([value, label]) => <option value={value}>{label}</option>)}
+  <select
+    data-theme-select
+    class="eyebrow cursor-pointer appearance-none bg-transparent outline-offset-4"
+  >
+    {OPTIONS.map(([value, label]) => (
+      <option value={value}>{label}</option>
+    ))}
   </select>
 </label>
 
