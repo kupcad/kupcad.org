@@ -16,16 +16,16 @@
     "@astrojs/svelte": "^9.1.7",
     "@fontsource-variable/geist": "^5.3.1",
     "@fontsource-variable/geist-mono": "^5.3.1",
-    "@kupcad/playground": "^0.1.16",
-    "@kupcad/ui": "^0.1.16",
-    "astro": "^7.5.1",
-    "svelte": "^5.60.2"
+    "@kupcad/playground": "^0.1.17",
+    "@kupcad/ui": "^0.1.17",
+    "astro": "^7.5.2",
+    "svelte": "^5.62.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@tailwindcss/vite": "^4.3.5",
-    "oxfmt": "0.82.0",
-    "oxlint": "1.97.0",
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   },
