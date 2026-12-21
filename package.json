@@ -16,8 +16,8 @@
     "@astrojs/svelte": "^9.1.7",
     "@fontsource-variable/geist": "^5.3.1",
     "@fontsource-variable/geist-mono": "^5.3.1",
-    "@kupcad/playground": "^0.1.17",
-    "@kupcad/ui": "^0.1.17",
+    "@kupcad/playground": "^0.1.18",
+    "@kupcad/ui": "^0.1.18",
     "astro": "^7.5.2",
     "svelte": "^5.62.0"
   },
